@@ -1,5 +1,3 @@
-# Accessibility
-
 This document outlines the accessibility information for the website.
 
 ## Alt-text
