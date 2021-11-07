@@ -1,4 +1,4 @@
-This document outlines how to update parts of the website. See [Contributing](https://github.com/UoGSOCIS/socis_website/blob/main/docs/Contributing.md) to see how to contribute to the repo. 
+This document outlines how to update parts of the website. See [Contributing](https://github.com/UoGSOCIS/socis_website/blob/main/CONTRIBUTING.md) to see how to contribute to the repo. 
 
 ## Exec/staff list
 
