@@ -48,6 +48,10 @@ Build
 docker build -t socis-web .
 ```
 
+```bash
+--build-arg VCS_REF=$(git rev-parse -q --verify HEAD) --build-arg BUILD_DATE=$(date -u +"%Y-%m-%dT%H:%M:%SZ"
+```
+
 Run the application
 
 ```bash
